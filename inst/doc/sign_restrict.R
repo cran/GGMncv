@@ -1,4 +1,4 @@
-## ---- include = FALSE---------------------------------------------------------
+## ----include = FALSE----------------------------------------------------------
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
@@ -17,7 +17,7 @@ pcors <- -cov2cor(solve(cor(ptsd))) + diag(ncol(ptsd))
 corrplot::corrplot(pcors, 
                    method = "shade")
 
-## ---- message=FALSE, warning=FALSE--------------------------------------------
+## ----message=FALSE, warning=FALSE---------------------------------------------
 # fit model
 fit <- GGMncv::ggmncv(cor(ptsd),
                       n = nrow(ptsd),

@@ -1,19 +1,23 @@
 Package: GGMncv
 Type: Package
 Title: Gaussian Graphical Models with Nonconvex Regularization
-Version: 2.1.1
-Date: 2021-12-13
-Authors@R: person("Donald", "Williams", email = "drwwilliams@ucdavis.edu", role = c("aut", "cre"))
-Description: Estimate Gaussian graphical models with nonconvex penalties <doi:10.31234/osf.io/ad57p>, 
-  including the atan Wang and Zhu (2016) <doi:10.1155/2016/6495417>, 
-  seamless L0 Dicker, Huang, and Lin (2013) <doi:10.5705/ss.2011.074>,
-  exponential Wang, Fan, and Zhu <doi:10.1007/s10463-016-0588-3>, 
-  smooth integration of counting and absolute deviation Lv and Fan (2009) <doi:10.1214/09-AOS683>,
-  logarithm Mazumder, Friedman, and Hastie (2011) <doi:10.1198/jasa.2011.tm09738>,
-  Lq, smoothly clipped absolute deviation Fan and Li (2001) <doi:10.1198/016214501753382273>,
-  and minimax concave penalty Zhang (2010) <doi:10.1214/09-AOS729>. There are also extensions
-  for computing variable inclusion probabilities, multiple regression coefficients, and 
-  statistical inference <doi:10.1214/15-EJS1031>.
+Version: 2.1.2
+Date: 2026-4-28
+Authors@R: c(person("Donald", "Williams", email = "drwwilliams@ucdavis.edu", role = "aut"),
+	     person("Philippe", "Rast", email = "rast.ph@gmail.com", role = c("cre")))
+Description: Estimate Gaussian graphical models with nonconvex penalties,
+  including methods described by Williams (2020) <doi:10.31234/osf.io/ad57p>.
+  Penalties include atan (Wang and Zhu, 2016) <doi:10.1155/2016/6495417>,
+  seamless L0 (Dicker, Huang and Lin, 2013) <doi:10.5705/ss.2011.074>,
+  exponential (Wang, Fan and Zhu, 2018) <doi:10.1007/s10463-016-0588-3>,
+  smooth integration of counting and absolute deviation (Lv and Fan, 2009)
+  <doi:10.1214/09-AOS683>, logarithm (Mazumder, Friedman and Hastie, 2011)
+  <doi:10.1198/jasa.2011.tm09738>, Lq, smoothly clipped absolute deviation
+  (Fan and Li, 2001) <doi:10.1198/016214501753382273>, and minimax concave
+  penalty (Zhang, 2010) <doi:10.1214/09-AOS729>. The package also provides
+  extensions for variable inclusion probabilities, multiple regression
+  coefficients, and statistical inference (Janková and van de Geer, 2015)
+  <doi:10.1214/15-EJS1031>.
 License: GPL-2
 Depends: R (>= 4.0.0)
 Imports: Rcpp (>= 1.0.4.6), Rdpack (>= 0.11-1), reshape, GGally (>=
@@ -25,14 +29,15 @@ Suggests: car, corpcor, corrplot, dplyr, NetworkToolbox,
         NetworkComparisonTest, nlshrink, rmarkdown, knitr
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.1.2
+RoxygenNote: 7.3.2
 LinkingTo: Rcpp, RcppArmadillo
 RdMacros: Rdpack, mathjaxr
-BugReports: https://github.com/donaldRwilliams/GGMncv/issues
+BugReports: https://github.com/rast-lab/GGMncv/issues
 VignetteBuilder: knitr
 NeedsCompilation: yes
-Packaged: 2021-12-14 12:42:28 UTC; bryce
-Author: Donald Williams [aut, cre]
-Maintainer: Donald Williams <drwwilliams@ucdavis.edu>
+Packaged: 2026-04-30 01:30:52 UTC; philippe
+Author: Donald Williams [aut],
+  Philippe Rast [cre]
+Maintainer: Philippe Rast <rast.ph@gmail.com>
 Repository: CRAN
-Date/Publication: 2021-12-15 07:40:28 UTC
+Date/Publication: 2026-05-04 19:00:24 UTC

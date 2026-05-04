@@ -1,10 +1,11 @@
-## ---- include = FALSE---------------------------------------------------------
+## ----include = FALSE----------------------------------------------------------
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
 )
 
-## ---- error=TRUE--------------------------------------------------------------
+## ----error=TRUE---------------------------------------------------------------
+try({
 library(GGMncv)
 
 # p > n
@@ -18,14 +19,15 @@ y <- MASS::mvrnorm(n = 49,
                    Sigma = main$cors)
 
 fit <- ggmncv(cor(y), n = nrow(y))
+})
 
-## ---- message=FALSE, warning=FALSE--------------------------------------------
+## ----message=FALSE, warning=FALSE---------------------------------------------
 fit <- ggmncv(cor(y), n = nrow(y), 
               penalty = "atan",
               progress = FALSE,
               initial = ledoit_wolf, Y = y)
 
-## ---- message=FALSE, warning=FALSE--------------------------------------------
+## ----message=FALSE, warning=FALSE---------------------------------------------
 plot(get_graph(fit), 
      node_size = 5)
 
@@ -56,7 +58,8 @@ score_binary(estimate = fit2$adj,
              model_name = "ss")
 
 
-## ---- error=TRUE--------------------------------------------------------------
+## ----error=TRUE---------------------------------------------------------------
+try({
 # p -> n
 main <- gen_net(p = 50, 
                 edge_prob = 0.05)
@@ -71,6 +74,7 @@ fit <- ggmncv(cor(y), n = nrow(y),
 
 score_binary(estimate = fit$adj, 
              true = main$adj)
+})
 
 ## -----------------------------------------------------------------------------
 fit <- ggmncv(cor(y), n = nrow(y), 
