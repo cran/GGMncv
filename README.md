@@ -31,8 +31,8 @@ used to compare GGMs.
 
 ## Installation
 
-You can install the released version (`2.1.2`) of **GGMncv** from
-[CRAN](https://CRAN.R-project.org) with:
+You can install the released version (`2.1.3`) of **GGMncv** from
+[CRAN](https://CRAN.R-project.org/package=GGMncv) with:
 
     install.packages("GGMncv")
 
@@ -480,7 +480,6 @@ Bühlmann, Peter, Markus Kalisch, and Lukas Meier. 2014.
 “<span class="nocase">High-Dimensional Statistics with a View Toward
 Applications in Biology</span>.” *Annual Review of Statistics and Its
 Application* 1 (1): 255–78.
-<https://doi.org/10.1146/annurev-statistics-022513-115545>.
 
 Bunea, Florentina, Yiyuan She, Hernando Ombao, Assawin Gongvatana, Kate
 Devlin, and Ronald Cohen. 2011. “Penalized Least Squares Regression
@@ -563,7 +562,7 @@ Williams, Donald R, Mijke Rhemtulla, Anna C Wysocki, and Philippe Rast.
 2019. “On Nonregularized Estimation of Psychological Networks.”
 *Multivariate Behavioral Research* 54 (5): 719–50.
 
-Zhang, Cun-Hui. 2010. “Nearly Unbiased Variable Selection Under Minimax
+Zhang, Cun-Hui. 2010. “Nearly Unbiased Variable Selection under Minimax
 Concave Penalty.” *The Annals of Statistics* 38 (2): 894–942.
 
 Zhang, Rong, Zhao Ren, and Wei Chen. 2018. “SILGGM: An Extensive r

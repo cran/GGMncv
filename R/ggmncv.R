@@ -1002,7 +1002,7 @@ print.ggmncv <- function(x, ...) {
 #' @return A \code{ggplot} object.
 #'
 #' @importFrom  ggplot2 aes ggplot  geom_point ylab facet_grid geom_line
-#' geom_vline geom_hline xlab ylab ggtitle theme element_text
+#' @importFrom  ggplot2 geom_vline geom_hline xlab ylab ggtitle theme element_text
 #'
 #' @importFrom reshape melt
 #'

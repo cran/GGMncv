@@ -146,7 +146,14 @@ adapt_deriv <- function(Theta, lambda, gamma = 0.5){
 gic_helper <- function(Theta, R, edges, n, p,
                        type = "bic",
                        ebic_gamma = ebic_gamma) {
-  log.like <- (n / 2) * (log(det(Theta)) - sum(diag(R %*% Theta)))
+  log_det <- determinant(Theta, logarithm = TRUE)
+  # Keep the original log semantics for nonpositive determinants.
+  log_det_theta <- if (log_det$sign > 0) {
+    as.numeric(log_det$modulus)
+  } else {
+    log(log_det$sign)
+  }
+  log.like <- (n / 2) * (log_det_theta - sum(diag(R %*% Theta)))
 
   neg_ll <- -2 * log.like
 

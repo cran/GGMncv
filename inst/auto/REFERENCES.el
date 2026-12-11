@@ -1,0 +1,56 @@
+;; -*- lexical-binding: t; -*-
+
+(TeX-add-style-hook
+ "REFERENCES"
+ (lambda ()
+   (setq TeX-command-extra-options
+         "-synctex=1")
+   (LaTeX-add-bibitems
+    "williams_null"
+    "sustik2012glassofast"
+    "williams_2021"
+    "van2017comparing"
+    "javanmard2014confidence"
+    "van2014asymptotically"
+    "zhang2014confidence"
+    "rodriguez_williams_rast_mulder_2020"
+    "emmert2019constrained"
+    "hastie2009elements"
+    "stephens1998"
+    "dicker2013variable"
+    "wang2016variable"
+    "wang2018variable"
+    "fan2001variable"
+    "zhang2010nearly"
+    "fan2009network"
+    "zou2008one"
+    "zhang2018silggm"
+    "li2015flare"
+    "jankova2015confidence"
+    "Buhlmann2014"
+    "goeman2018l1"
+    "bunea2011penalized"
+    "hastie2015statistical"
+    "armour2017network"
+    "mazumder2011sparsenet"
+    "kass1995bayes"
+    "zhao2006model"
+    "williams2020back"
+    "williams2019nonregularized"
+    "tibshirani2011regression"
+    "loh2012structure"
+    "zou2006adaptive"
+    "lv2009unified"
+    "knight2000asymptotics"
+    "tibshirani1996regression"
+    "kim2012consistent"
+    "kwan2014regression"
+    "sachs2002bayesian"
+    "berk2013valid"
+    "lee2016exact"
+    "ledoit2004well"
+    "Foygel2010"
+    "williams2020beyond"
+    "psych"))
+ '(or :bibtex :latex))
+
